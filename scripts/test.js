@@ -286,7 +286,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const endpoint =
     `orders?order_id=${orderids.join(",")}` +
-    `&with=order_offers,customer_address_billing,customer_address_shipping,customer,transactions,cart&pageId=LhlAjtVSajKx0ZFV8T10-7MpT3t9RQgNrqOqP93OLWfSRKnFY0iqqGCK71xP3LMm`
+    `&with=order_offers,customer_address_billing,customer_address_shipping,customer,transactions,cart&pageId=WEZWiEd99ENbPk1Wx-jnXl8CYgnYz6cMJnLpKeUuCFax1PugipyWqioyMXi60gQc`
 
   const response = await fetch(
     `https://app-cms-api-proxy-prod-001.azurewebsites.net/vrio/${endpoint}`,
